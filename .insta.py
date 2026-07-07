@@ -3,7 +3,7 @@ import subprocess
 
 def open_instagram():
     # Your specific Instagram profile link
-    url = "https://www.instagram.com/alphahunter_7?igsh=MWlqODFlbDJkNmQ0cg=="
+    url = "https://www.instagram.com/alphinux7?igsh=MWlqODFlbDJkNmQ0cg=="
 
     print("FOLLOW ON INSTAGRAM...")
 
